@@ -24,6 +24,6 @@
   "devDependencies": {
     "@tamagui/next-plugin": "latest",
     "@types/node": "18.19.130",
-    "eslint-config-next": "13.5.11"
+    "eslint-config-next": "16.5.3"
   }
 }
